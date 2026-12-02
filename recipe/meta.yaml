@@ -22,7 +22,7 @@ requirements:
     - cython
     - meson-python
     - ninja
-    - pkg-config
+    - pkgconf
     - python-build
     - numpy
     - pip
